@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Proyecto Curso 12 Días con Gemini de Código Facilito
 
-## Getting Started
+## En este proyecto, se realizó una plataforma web desplegada dentro de **Google Cloud**, donde introduces tus datos (nombre, ciudad y carta) y Santa Claus te da una respuesta única debido a esta generada mediante **Inteligencia Artificial Generativa**, al mismo tiempo, tu carta junto con la respuesta de Santa se guarda en la base de datos **Firestore en Cloud**.
 
-First, run the development server:
+### Imágenes del Proyecto:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. Visualización de la Interfaz web del proyecto desplegada en Google Cloud:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![imagen_principal](img_readme/imagen_principal.png)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2. Visualización de las cartas recientes en ese momento:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![imagen_cartas_recientes](img_readme/imagen_previa_cartas.png)
 
-## Learn More
+3. Carta escrita por el usuario:
 
-To learn more about Next.js, take a look at the following resources:
+![imagen_carta_escrita](img_readme/imagen_carta_escrita.png)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. La espera de la respuesta de Santa:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+![imagen_espera_respuesta](img_readme/imagen_envio_carta.png)
 
-## Deploy on Vercel
+5. La respuesta de Santa:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+![imagen_respuesta_santa](img_readme/imagen_respuesta_santa1.png)
+![imagen_espera_respuesta](img_readme/imagen_respuesta_santa2.png)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+6. Actualización de Cartas Recientes con la nueva carta para Santa:
+
+![imagen_actualizacion_cartas](img_readme/imagen_buzon_actualizado.png)
+
+7. Demostración de guardado de cartas en Google Cloud Firestore:
+
+![imagen_db](img_readme/imagen_cartas_dbnosql.png)
+
+## Link para la visualización del Proyecto: https://correspondencia-santa-391194775369.us-central1.run.app
+
+
